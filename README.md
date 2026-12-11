@@ -18,6 +18,19 @@
 
 ---
 
+## Contents
+
+- [🌟 Live Deployments & Demo Links](#-live-deployments--demo-links)
+- [📑 Platform Overview & Core Innovations](#-platform-overview--core-innovations)
+- [🏛️ System Architecture](#-system-architecture)
+- [👥 Role Matrix & Workflows](#-role-matrix--workflows)
+- [🔐 Default Seed Logins (Quick-Fill Available)](#-default-seed-logins-quick-fill-available)
+- [🔒 Security & Enterprise Compliance](#-security--enterprise-compliance)
+- [📡 REST API Specification](#-rest-api-specification)
+- [🚀 Quick Local Setup](#-quick-local-setup)
+- [📂 Repository Structure](#-repository-structure)
+- [📜 License](#-license)
+
 ## 🌟 Live Deployments & Demo Links
 
 | Platform | Deployment Type | Live URL / Deploy Link | Status |
